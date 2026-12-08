@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "zip": "https://raw.githubusercontent.com/rukman15/simpul-rilis/main/sigap/sigap-update-1.5.0.zip",
-  "sha256": "f67e76305fee397e6a658d79c4d2ea36d836e52282985324a7264074c9956f92",
-  "notes": "Unduh video dari situs lain, playlist, penjadwal, dan pembaruan otomatis."
+  "version": "1.6.0",
+  "zip": "https://raw.githubusercontent.com/rukman15/simpul-rilis/main/sigap/sigap-update-1.6.0.zip",
+  "sha256": "1fbd4fd34031971d576d64798859233ecc1d5af1e3df89c9edb1375f5e8c5da6",
+  "notes": "Jendela aplikasi sendiri (tanpa browser): daftar unduhan, Buka file/folder, Tambah URL, dan Opsi."
 }
