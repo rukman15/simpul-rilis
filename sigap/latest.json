@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "zip": "https://raw.githubusercontent.com/rukman15/simpul-rilis/main/sigap/sigap-update-1.6.0.zip",
-  "sha256": "1fbd4fd34031971d576d64798859233ecc1d5af1e3df89c9edb1375f5e8c5da6",
-  "notes": "Jendela aplikasi sendiri (tanpa browser): daftar unduhan, Buka file/folder, Tambah URL, dan Opsi."
+  "version": "1.6.1",
+  "zip": "https://raw.githubusercontent.com/rukman15/simpul-rilis/main/sigap/sigap-update-1.6.1.zip",
+  "sha256": "6dd2c21a45715a1e4f2213749dd8b6228d9636c494b12191cc9bd2005d3e6732",
+  "notes": "Sisa waktu kini ditulis jelas (dtk, mnt, jam)."
 }
